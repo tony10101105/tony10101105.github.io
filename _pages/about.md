@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello. I am a first-year DPhil student at the University of Oxford. I work on AI safety and interpretability. My research focuses on how intelligence emerges and evolves in AI models through interaction with the world, and how to ensure these systems remain aligned with and beneficial to humanity. I am fortunate to be supervised by [Fazl Barez](https://fazlbarez.com/) and [Maike Osborne](https://maikeosborne.com/). Before Oxford, I did my undergraduate studies at National Taiwan University (NTU), where I majored in Electrical Engineering with a double major in Economics.
+Hello. I am a first-year DPhil student at the University of Oxford. I work on AI safety and interpretability. My research focuses on how intelligence emerges and evolves in AI models through interaction with the world, and how to ensure these systems remain aligned with and beneficial to humanity. I am fortunate to be supervised by [Fazl Barez](https://fazlbarez.com/) and [Maike Osborne](https://maikeosborne.com/). Before Oxford, I did my undergraduate studies at National Taiwan University (NTU), where I majored in Electrical Engineering with a double major in Economics. I am grateful to be supported by the Technical AI Governance Studentship.
 
 [My CV](/files/Tung-Yu Wu - CV.pdf)
 
@@ -17,7 +17,7 @@ Featured Publications
 \* denotes equal contribution.
 
 **[Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety](https://arxiv.org/abs/2611.08438)**  
-Fazl Barez\*, **Tung-Yu Wu\***, et al.  
+Fazl Barez\*, **Tung-Yu Wu\***, Hunar Batra, Gabriele Dominici, Florent Draye, Yanai Elazar, Damiano Fornasiere, Antía García, Abir Harrasse, Riley Harris, Sara Hooker, Michael Lan, Belinda Z. Li, Aaron Maiwald, Narmeen Fatimah Oozeer, Naomi Saphra, Or David Shafran, Adi Simhi, Robert Trager, Shriyash Kaustubh Upadhyay, Ziyu Yao, Yu Zhao, Shay B. Cohen, Mor Geva, Yoshua Bengio, Stella Biderman, Hassan Sajjad  
 *arXiv preprint arXiv:2611.08438*, 2026
 
 **[Query Circuits: Explaining How Language Models Answer User Prompts](https://arxiv.org/abs/2509.24808)**  

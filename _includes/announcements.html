@@ -1,0 +1,28 @@
+<section class="announcements" aria-labelledby="announcements">
+  <div class="announcements__header">
+    <h2 id="announcements">Announcements</h2>
+    <button type="button" hidden aria-controls="announcement-list" aria-expanded="false">Show all</button>
+  </div>
+  <ol id="announcement-list" tabindex="0" aria-labelledby="announcements" role="list">
+    {% for item in site.data.announcements %}
+    <li>
+      <time datetime="{{ item.date }}">{% if item.date.size == 7 %}{{ item.date | append: '-01' | date: '%b %Y' }}{% else %}{{ item.date }}{% endif %}</time>
+      <div>{{ item.text | markdownify }}</div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+<script>
+  (function () {
+    const list = document.getElementById('announcement-list');
+    const button = document.querySelector('.announcements__header button');
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      const expanded = list.classList.toggle('is-expanded');
+      button.setAttribute('aria-expanded', String(expanded));
+      button.textContent = expanded ? 'Show less' : 'Show all';
+      list.tabIndex = expanded ? -1 : 0;
+      list.scrollTop = 0;
+    });
+  })();
+</script>

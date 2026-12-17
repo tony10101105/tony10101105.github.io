@@ -399,3 +399,114 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/* Homepage announcements */
+.announcements {
+  --announcement-accent: #236d80;
+}
+
+html[data-theme="dark"] .announcements {
+  --announcement-accent: #93e1f4;
+}
+
+.announcements__header {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5em;
+  margin-top: 2.5em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.page__content .announcements__header h2 {
+  margin: 0;
+  border: 0;
+}
+
+.announcements__header button {
+  background: none;
+  border: 0;
+  padding: 0.5em 0;
+  font: inherit;
+  font-size: 0.85em;
+  min-height: 44px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.announcements ol {
+  max-height: 15em;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0 0.6em 0 0;
+  border-bottom: 1px solid var(--global-border-color);
+  scrollbar-width: thin;
+  scrollbar-color: var(--global-dark-border-color) transparent;
+}
+
+.announcements ol.is-expanded {
+  max-height: none;
+  overflow: visible;
+}
+
+.announcements li {
+  display: grid;
+  grid-template-columns: 5em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.5em;
+  padding: 0.65em 0;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+.announcements li + li {
+  border-top: 1px solid var(--global-border-color);
+}
+
+.announcements time {
+  font-size: 0.9em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.page__content .announcements p {
+  margin: 0;
+}
+
+.announcements a,
+.announcements button,
+.announcements li:first-child time {
+  color: var(--announcement-accent);
+  text-underline-offset: 0.15em;
+}
+
+.announcements button:hover,
+.announcements a:hover {
+  color: var(--global-text-color);
+  text-decoration: underline;
+}
+
+.announcements :focus-visible {
+  outline: 2px solid var(--announcement-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 32em) {
+  .announcements li {
+    grid-template-columns: 1fr;
+    gap: 0.15em;
+  }
+}
+
+@media print {
+  .announcements ol {
+    max-height: none;
+    overflow: visible;
+  }
+
+  .announcements button {
+    display: none;
+  }
+}

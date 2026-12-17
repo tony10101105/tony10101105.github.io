@@ -1,0 +1,60 @@
+# Newest first. Use YYYY-MM or YYYY when only the year is known.
+- date: "2026-12"
+  text: >-
+    alphaXiv selected [Understanding AI from the Inside](https://arxiv.org/abs/2611.08438) as one of its [**Top 100 AI Papers in 2026**](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026#user-content-interpretability-and-safety).
+
+- date: "2026-12"
+  text: >-
+    Our position paper [Chain-of-Thought Is Not Explainability](https://arxiv.org/abs/2611.31271) appeared at **NeurIPS 2026**.
+
+- date: "2026-11"
+  text: >-
+    I received a travel grant to attend the [Science of Physical AI Safety workshop](https://spais-ws.org/) at **CoRL 2026** in Austin.
+
+- date: "2026-11"
+  text: >-
+    We released [our survey on mechanistic interpretability](https://arxiv.org/abs/2611.08438). When does understanding how a model works help us make it safer?
+
+- date: "2026-10"
+  text: >-
+    We introduced [CLT-Forge](https://aclanthology.org/2026.emnlp-demos.80/), a library for cross-layer transcoders and attribution graphs, at **EMNLP 2026**.
+
+- date: "2026-10"
+  text: >-
+    I started my DPhil in Engineering Science at **Oxford**, supported by the [Technical AI Governance Studentship](https://aigi.ox.ac.uk/technical-ai-governance-programme/).
+
+- date: "2026-07"
+  text: >-
+    **ICML 2026** featured two of our papers, [Query Circuits](https://proceedings.mlr.press/v306/wu26a.html) and our [position paper on token taxes](https://proceedings.mlr.press/v306/irwin26a.html) with Lucas Irwin.
+
+- date: "2025-04"
+  text: >-
+    Our paper on [U-shaped and inverted-U scaling in language models](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f696200311b445af686c3ebd87ade1d7-Abstract-Conference.html) appeared at **ICLR 2025**.
+
+- date: "2025-02"
+  text: >-
+    Our work on [data-efficient 3D visual grounding](https://openaccess.thecvf.com/content/WACV2025/papers/Wu_Data-Efficient_3D_Visual_Grounding_via_Order-Aware_Referring_WACV_2025_paper.pdf) appeared at **WACV 2025**.
+
+- date: "2024-12"
+  text: >-
+    Our [paper on scaling](https://proceedings.iclr.cc/paper_files/paper/2025/hash/f696200311b445af686c3ebd87ade1d7-Abstract-Conference.html) was selected for an **oral presentation** at the NeurIPS ATTRIB workshop (4 of 99 submissions).
+
+- date: "2024-07"
+  text: >-
+    We introduced [Audio Network Dissection](https://proceedings.mlr.press/v235/wu24q.html) at **ICML 2024** to explain what neurons in acoustic models detect.
+
+- date: "2024"
+  text: >-
+    I graduated from National Taiwan University with a double major in Electrical Engineering and Economics.
+
+- date: "2022"
+  text: >-
+    Our project won the **Infineon Enterprise Award** at MakeNTU and was exhibited at COMPUTEX.
+
+- date: "2021-12"
+  text: >-
+    Our work on [self-supervised speech models for audio representations](https://proceedings.mlr.press/v166/wu22a.html) was featured in a lightning talk at the **NeurIPS HEAR Challenge**.
+
+- date: "2021-11"
+  text: >-
+    Our [paper on credit card fraud detection](https://doi.org/10.1109/TAAI54685.2021.00014) won the **Best Paper Award** at TAAI 2021.

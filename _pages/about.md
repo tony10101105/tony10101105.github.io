@@ -11,6 +11,8 @@ Hello. I am a first-year DPhil student at the University of Oxford. I work on AI
 
 [My CV](/files/Tung-Yu Wu - CV.pdf)
 
+{% include announcements.html %}
+
 Featured Publications
 ------
 
@@ -32,7 +34,7 @@ Fazl Barez, **Tung-Yu Wu**, Iván Arcuschin, Michael Lan, Vincent Wang, Noah Sie
 **Tung-Yu Wu**, Pei-Yu Lo  
 *International Conference on Learning Representations (ICLR)*, 2025 & **Oral Presentation** at NeurIPS'24 Workshop on Attributing Model Behavior at Scale (ATTRIB)
 
-**[AND: Audio Network Dissection for Interpreting Deep Acoustic Models](https://proceedings.mlr.press/v235/wu24ac.html)**  
+**[AND: Audio Network Dissection for Interpreting Deep Acoustic Models](https://proceedings.mlr.press/v235/wu24q.html)**<br />
 **Tung-Yu Wu\***, Yu-Xiang Lin\*, Tsui-Wei Weng  
 *International Conference on Machine Learning (ICML)*, 2024
 

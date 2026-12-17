@@ -1,7 +1,7 @@
 # Newest first. Use YYYY-MM or YYYY when only the year is known.
 - date: "2026-12"
   text: >-
-    alphaXiv selected [Understanding AI from the Inside](https://arxiv.org/abs/2611.08438) as one of its [**Top 100 AI Papers in 2026**](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026#user-content-interpretability-and-safety).
+    alphaXiv selected [Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety](https://arxiv.org/abs/2611.08438) as one of its [**Top 100 AI Papers in 2026**](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026#user-content-interpretability-and-safety).
 
 - date: "2026-12"
   text: >-
@@ -13,7 +13,7 @@
 
 - date: "2026-11"
   text: >-
-    We released [our survey on mechanistic interpretability](https://arxiv.org/abs/2611.08438). When does understanding how a model works help us make it safer?
+    We released [Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety](https://arxiv.org/abs/2611.08438). When does understanding how a model works help us make it safer?
 
 - date: "2026-10"
   text: >-
@@ -46,10 +46,6 @@
 - date: "2024"
   text: >-
     I graduated from National Taiwan University with a double major in Electrical Engineering and Economics.
-
-- date: "2022"
-  text: >-
-    Our project won the **Infineon Enterprise Award** at MakeNTU and was exhibited at COMPUTEX.
 
 - date: "2021-12"
   text: >-
